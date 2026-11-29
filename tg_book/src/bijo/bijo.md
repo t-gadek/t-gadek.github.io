@@ -24,3 +24,4 @@ Kurs obejmuje zagadnienia z zakresu:
 - [Laboratorium 04: Wzorzec projektowy fasada.](../static/bijo/lab/bijo_lab_04.pdf)
 - [Laboratorium 05: Testy jednostkowe i akceptacyjne.](../static/bijo/lab/bijo_lab_05.pdf)
 - [Laboratorium 06: Testy E2E.](../static/bijo/lab/bijo_lab_06.pdf)
+- [Laboratorium 07: Tworzenie bezpiecznych aplikacji z pomocą AI/TDD (projekt).](../static/bijo/lab/bijo_lab_07.pdf)
