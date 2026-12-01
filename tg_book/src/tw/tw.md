@@ -17,3 +17,6 @@ twojej aplikacji z narzędziami AI.
 - [Lekcja 06: Kaskadowe arkusze stylów.](../static/tw/technologie_www_lekcja_06.pdf)
 - [Lekcja 07: HTML, CSS i JavaScript - praktyczny projekt.](../static/tw/technologie_www_lekcja_07.pdf)
 - [Lekcja 08: JavaScript.](../static/tw/technologie_www_lekcja_08.pdf)
+- [Lekcja 09: Apps Script, automatyzacja i korespondencja seryjna.](../static/tw/technologie_www_lekcja_09.pdf)
+- [Lekcja 10: Testowanie oprogramowania - kalkulator. Test Case & Bug Report.](../static/tw/technologie_www_lekcja_10.pdf)
+- [Lekcja 11: Testowanie oprogramowania - portfolio. Test Case & Bug Report.](../static/tw/technologie_www_lekcja_11.pdf)
