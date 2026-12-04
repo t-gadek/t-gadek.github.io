@@ -25,3 +25,4 @@ Kurs obejmuje zagadnienia z zakresu:
 - [Laboratorium 05: Testy jednostkowe i akceptacyjne.](../static/bijo/lab/bijo_lab_05.pdf)
 - [Laboratorium 06: Testy E2E.](../static/bijo/lab/bijo_lab_06.pdf)
 - [Laboratorium 07: Tworzenie bezpiecznych aplikacji z pomocą AI/TDD (projekt).](../static/bijo/lab/bijo_lab_07.pdf)
+- [Laboratorium 08: Automatyzacja testów API.](../static/bijo/lab/bijo_lab_08.pdf)
