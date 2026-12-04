@@ -12,6 +12,7 @@ Kurs wprowadza w praktyczne wykorzystanie narzędzi Google Workspace. Studenci u
 - [Laboratorium 06: Wprowadzenie do analizy danych w Google Sheets.](../static/ti/ti_lab_06.pdf)
 - [Laboratorium 07: Kolokwium 1.](../static/ti/ti_lab_07.pdf)
 - [Laboratorium 08: Wizualizacja zjawisk społecznych za pomocą wykresów w Google Sheets.](../static/ti/ti_lab_08.pdf)
+- [Laboratorium 09: Zarządzanie dużymi bazami danych w Google Sheets.](../static/ti/ti_lab_09.pdf)
 
 <!--
 - [Wprowadzenie do Google Docs](./lab/google-docs.md)
