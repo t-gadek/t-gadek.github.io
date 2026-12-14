@@ -15,6 +15,10 @@ Kurs obejmuje zagadnienia z zakresu:
 - [Wykład 04: SOLID i Clean Code.](../static/bijo/lecture/bijo_lecture_04.pdf)
 - [Wykład 05: Wprowadzenie do testowania, piramida testów i Spock Framework](../static/bijo/lecture/bijo_lecture_05.pdf)
 - [Wykład 06: Testy integracyjne, atrapy, TDD i E2E](../static/bijo/lecture/bijo_lecture_06.pdf)
+- Wykład 07: Podsumowanie wiadomości.
+- [Wykład 08: Wprowadzenie do bezpieczeństwa.](../static/bijo/lecture/bijo_lecture_08.pdf)
+- [Wykład 09: Historia bezpieczeństwa oprogramowania.](../static/bijo/lecture/bijo_lecture_09.pdf)
+
 
 ## Laboratorium
 
