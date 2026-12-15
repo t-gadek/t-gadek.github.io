@@ -20,3 +20,6 @@ twojej aplikacji z narzędziami AI.
 - [Lekcja 09: Apps Script, automatyzacja i korespondencja seryjna.](../static/tw/technologie_www_lekcja_09.pdf)
 - [Lekcja 10: Testowanie oprogramowania - kalkulator. Test Case & Bug Report.](../static/tw/technologie_www_lekcja_10.pdf)
 - [Lekcja 11: Testowanie oprogramowania - portfolio. Test Case & Bug Report.](../static/tw/technologie_www_lekcja_11.pdf)
+- [Lekcja 12: Pamięć przeglądarki - localStorage.](../static/tw/technologie_www_lekcja_12.pdf)
+- [Lekcja 13: Pobieranie danych z internetu - funkcja fetch().](../static/tw/technologie_www_lekcja_13.pdf)
+- [Lekcja 14: GitHub Pages - wirtualna wizytówka w internecie.](../static/tw/technologie_www_lekcja_14.pdf)
