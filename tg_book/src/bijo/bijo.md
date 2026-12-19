@@ -31,3 +31,4 @@ Kurs obejmuje zagadnienia z zakresu:
 - [Laboratorium 07: Tworzenie bezpiecznych aplikacji z pomocą AI/TDD (projekt).](../static/bijo/lab/bijo_lab_07.pdf)
 - [Laboratorium 08: Automatyzacja testów API.](../static/bijo/lab/bijo_lab_08.pdf)
 - [Laboratorium 09: Audyt i naprawa podatności (IDOR, błędna konfiguracja, wycieki w logach, XSS).](../static/bijo/lab/bijo_lab_09.pdf)
+- [Laboratorium 10: Audyt i naprawa podatności (słabe haszowanie, SQLi, błędna konfiguracja CORS).](../static/bijo/lab/bijo_lab_10.pdf)
