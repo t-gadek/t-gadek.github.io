@@ -32,3 +32,4 @@ Kurs obejmuje zagadnienia z zakresu:
 - [Laboratorium 08: Automatyzacja testów API.](../static/bijo/lab/bijo_lab_08.pdf)
 - [Laboratorium 09: Audyt i naprawa podatności (IDOR, błędna konfiguracja, wycieki w logach, XSS).](../static/bijo/lab/bijo_lab_09.pdf)
 - [Laboratorium 10: Audyt i naprawa podatności (słabe haszowanie, SQLi, błędna konfiguracja CORS).](../static/bijo/lab/bijo_lab_10.pdf)
+- [Laboratorium 11: Audyt i naprawa podatności (CSRF, brute-force, brak kontroli dostępu do funkcji).](../static/bijo/lab/bijo_lab_11.pdf)

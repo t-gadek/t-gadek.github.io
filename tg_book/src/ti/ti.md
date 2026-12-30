@@ -15,6 +15,7 @@ Kurs wprowadza w praktyczne wykorzystanie narzędzi Google Workspace. Studenci u
 - [Laboratorium 09: Zarządzanie dużymi bazami danych w Google Sheets.](../static/ti/ti_lab_09.pdf)
 - [Laboratorium 10: Zasady projektowania prezentacji w Google Slides.](../static/ti/ti_lab_10.pdf)
 - [Laboratorium 11: Zarządzanie czasem w ekosystemie Google. Google Keep i Google Calendar.](../static/ti/ti_lab_11.pdf)
+- [Laboratorium 12: Organizacja pracy własnej i zarządzanie zadaniami z wykorzystaniem Google Tasks.](../static/ti/ti_lab_12.pdf)
 
 <!--
 - [Wprowadzenie do Google Docs](./lab/google-docs.md)
